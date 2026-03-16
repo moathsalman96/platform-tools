@@ -4,3 +4,4 @@ kind: Kustomization
 resources:
   - flux-system/
   - efk-logging/overlays/dev
+  - karpenter/overlays/dev

@@ -21,6 +21,6 @@ Container images for the sample app are built by GitHub Actions, scanned with Tr
 
 ## Related
 
-The cluster itself is built with Terraform in [Infra-Platform-Business-Tools](https://github.com/moathsalman4/Infra-Platform-Business-Tools).
+The cluster itself is built with Terraform in [Infra-Platform-Business-Tools](https://github.com/moathsalman96/Infra-Platform-Business-Tools).
 
 AWS account numbers in this repo are placeholders (`123456789012`).

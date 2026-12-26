@@ -19,7 +19,7 @@ function Home() {
            className="text-blue-400 hover:underline">
           LinkedIn
         </a>
-        <a href="https://github.com/moathsalman4"
+        <a href="https://github.com/moathsalman96"
            target="_blank" rel="noreferrer"
            className="text-blue-400 hover:underline">
           GitHub

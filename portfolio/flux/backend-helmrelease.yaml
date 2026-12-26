@@ -16,7 +16,7 @@ spec:
   values:
     replicaCount: 2
     image:
-      repository: 665832051028.dkr.ecr.us-east-1.amazonaws.com/portfolio-backend
+      repository: 123456789012.dkr.ecr.us-east-1.amazonaws.com/portfolio-backend
       tag: "latest"
       pullPolicy: Always
     service:

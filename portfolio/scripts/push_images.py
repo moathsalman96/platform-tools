@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Build, tag, and push Docker images to AWS ECR.
-Usage: Run from the repo root (/Users/moathsalman/github-actions/platform-tools)
+Usage: Run from the repo root (platform-tools)
        python3 portfolio/scripts/push_images.py
 """
 
@@ -11,7 +11,7 @@ import sys
 
 # ---------- CONFIGURATION ----------
 AWS_REGION = "us-east-1"
-AWS_ACCOUNT_ID = "665832051028"  # Replace with your actual account ID
+AWS_ACCOUNT_ID = "123456789012"  # Placeholder: use your own account ID
 ECR_REGISTRY = f"{AWS_ACCOUNT_ID}.dkr.ecr.{AWS_REGION}.amazonaws.com"
 
 IMAGES = [

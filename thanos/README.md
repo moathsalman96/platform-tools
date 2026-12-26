@@ -207,7 +207,7 @@ cat > /tmp/thanos-trust-policy.json <<EOF
   "Statement": [{
     "Effect": "Allow",
     "Principal": {
-      "Federated": "arn:aws:iam::665832051028:oidc-provider/oidc.eks.us-east-1.amazonaws.com/id/${OIDC_ID}"
+      "Federated": "arn:aws:iam::123456789012:oidc-provider/oidc.eks.us-east-1.amazonaws.com/id/${OIDC_ID}"
     },
     "Action": "sts:AssumeRoleWithWebIdentity",
     "Condition": {
@@ -228,7 +228,7 @@ aws iam create-role \
 
 aws iam attach-role-policy \
   --role-name projectx-thanos-irsa-role \
-  --policy-arn arn:aws:iam::665832051028:policy/ThanosS3Policy
+  --policy-arn arn:aws:iam::123456789012:policy/ThanosS3Policy
 ```
 
 > **Note:** We initially tried `eksctl create iamserviceaccount` but it failed because the cluster name contains underscores, which breaks CloudFormation stack naming. Manual role creation works around this.
@@ -244,12 +244,12 @@ metadata:
   name: thanos-sa
   namespace: monitoring
   annotations:
-    eks.amazonaws.com/role-arn: arn:aws:iam::665832051028:role/projectx-thanos-irsa-role
+    eks.amazonaws.com/role-arn: arn:aws:iam::123456789012:role/projectx-thanos-irsa-role
 EOF
 
 # Also annotate the existing Prometheus SA (for the sidecar)
 kubectl annotate sa prometheus-server -n monitoring \
-  eks.amazonaws.com/role-arn=arn:aws:iam::665832051028:role/projectx-thanos-irsa-role
+  eks.amazonaws.com/role-arn=arn:aws:iam::123456789012:role/projectx-thanos-irsa-role
 ```
 
 ### Phase 2: Object Store Secret

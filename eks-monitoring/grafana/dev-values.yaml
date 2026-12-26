@@ -12,7 +12,7 @@ grafana:
   datasourceUrl: "http://thanos-query.monitoring:9090"
   
   # IRSA role ARN created by Terraform (pod assumes this to read Secrets Manager)
-  irsaRoleArn: "arn:aws:iam::665832051028:role/projectx_cluster_ubuntu25b-grafana-role" 
+  irsaRoleArn: "arn:aws:iam::123456789012:role/projectx_cluster_ubuntu25b-grafana-role" 
 
   resources:
     requests:

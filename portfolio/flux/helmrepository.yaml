@@ -6,5 +6,5 @@ metadata:
 spec:
   type: oci
   interval: 5m
-  url: oci://665832051028.dkr.ecr.us-east-1.amazonaws.com
+  url: oci://123456789012.dkr.ecr.us-east-1.amazonaws.com
   provider: aws

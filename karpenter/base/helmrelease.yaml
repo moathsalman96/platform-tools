@@ -21,7 +21,7 @@ spec:
   values:
     serviceAccount:
       annotations:
-        eks.amazonaws.com/role-arn: arn:aws:iam::665832051028:role/karpenter_irsa_role
+        eks.amazonaws.com/role-arn: arn:aws:iam::123456789012:role/karpenter_irsa_role
     settings:
       clusterName: projectx_cluster_ubuntu25b
       clusterEndpoint: https://FDA5375AA8B3D590F0DF1CECDC23C240.gr7.us-east-1.eks.amazonaws.com

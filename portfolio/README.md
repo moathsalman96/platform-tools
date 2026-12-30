@@ -2,7 +2,7 @@
 
 A personal portfolio project deployed on Kubernetes (EKS) using GitOps principles with FluxCD, Istio service mesh, and automated CI/CD via GitHub Actions. Built with production practices: image scanning, automatic TLS, health checks and two copies of each service.
 
-**Site:** [moathsalman96.github.io/platform-tools](https://moathsalman96.github.io/platform-tools/), hosted on GitHub Pages. The code and setup steps are below.
+**Site:** [moathsalman.com](https://moathsalman.com), hosted on GitHub Pages. The code and setup steps are below.
 
 ---
 

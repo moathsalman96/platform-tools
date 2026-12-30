@@ -59,4 +59,4 @@ The Prometheus and Grafana charts from this repository, watching the sample app.
 
 ## Status
 
-The AWS environment is turned off, so the deploy pipelines are skipped. The sample site is hosted on [GitHub Pages](https://moathsalman96.github.io/platform-tools/). The cluster itself is built with Terraform in [Infra-Platform-Business-Tools](https://github.com/moathsalman96/Infra-Platform-Business-Tools). AWS account numbers here are placeholders (`123456789012`).
+The AWS environment is turned off, so the deploy pipelines are skipped. The sample site is hosted on GitHub Pages at [moathsalman.com](https://moathsalman.com). The cluster itself is built with Terraform in [Infra-Platform-Business-Tools](https://github.com/moathsalman96/Infra-Platform-Business-Tools). AWS account numbers here are placeholders (`123456789012`).

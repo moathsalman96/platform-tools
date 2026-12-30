@@ -22,6 +22,8 @@ env:
 
 jobs:
   deploy-platform-tools:
+    # Skipped while the AWS environment is off. Set the AWS_ENABLED variable to true to turn it on.
+    if: vars.AWS_ENABLED == 'true'
     runs-on: ubuntu-latest
 
     # Use GitHub Environments so vars.IAM_ROLE is accessible.

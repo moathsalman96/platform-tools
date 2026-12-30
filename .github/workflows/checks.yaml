@@ -1,0 +1,60 @@
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  manifests:
+    name: Charts and manifests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/setup-helm@v4
+      - uses: azure/setup-kubectl@v4
+
+      - name: Lint and render Helm charts
+        run: |
+          set -euo pipefail
+          for chart in portfolio/helm-charts/*/; do
+            helm lint "$chart"
+            helm template test "$chart" > /dev/null
+          done
+          for chart in eks-monitoring/prometheus eks-monitoring/grafana; do
+            for values in "$chart"/*-values.yaml; do
+              helm lint "$chart" -f "$values"
+              helm template test "$chart" -f "$values" > /dev/null
+            done
+          done
+
+      - name: Build every Kustomize folder
+        run: |
+          set -euo pipefail
+          find . -name kustomization.yaml -not -path './.git/*' -print0 |
+            while IFS= read -r -d '' file; do
+              echo "Building $(dirname "$file")"
+              kubectl kustomize "$(dirname "$file")" > /dev/null
+            done
+
+  security:
+    name: Security scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan for committed secrets
+        uses: aquasecurity/trivy-action@master
+        with:
+          scan-type: fs
+          scanners: secret
+          exit-code: 1
+      - name: Report misconfigurations
+        uses: aquasecurity/trivy-action@master
+        with:
+          scan-type: config
+          severity: HIGH,CRITICAL
+          exit-code: 0

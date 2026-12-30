@@ -12,6 +12,8 @@ permissions:
 
 jobs:
   build-and-push:
+    # Skipped while the AWS environment is off. Set the AWS_ENABLED variable to true to turn it on.
+    if: vars.AWS_ENABLED == 'true'
     runs-on: ubuntu-latest
     environment: dev
 

@@ -31,6 +31,7 @@ flowchart LR
 | [`eks-monitoring/`](eks-monitoring) | Prometheus and Grafana Helm charts; Grafana's admin password comes from AWS Secrets Manager |
 | [`thanos/`](thanos) | Keeps metrics long term in S3 and queries them in one place |
 | [`efk-logging/`](efk-logging) | Collects logs with Fluent Bit into Elasticsearch and Kibana |
+| [`otel-tracing/`](otel-tracing) | Learning example, not deployed: OpenTelemetry Collector with tail sampling and a queue on disk |
 | [`sealed-secrets/`](sealed-secrets) | Stores encrypted secrets safely in Git |
 | [`portfolio/`](portfolio) | Two-service sample app: Helm charts, Istio gateway, automatic TLS, build and scan pipeline |
 

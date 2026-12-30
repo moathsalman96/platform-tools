@@ -47,10 +47,16 @@ Prometheus and Grafana are installed by a [GitHub Actions workflow](.github/work
 
 [`checks.yaml`](.github/workflows/checks.yaml) needs no cloud access. It lints and renders every Helm chart, builds every Kustomize folder, blocks committed secrets and reports risky settings.
 
+## Monitoring in action
+
+![Grafana cluster overview dashboard](docs/grafana-cluster-overview.png)
+
+The Prometheus and Grafana charts from this repository, watching the sample app.
+
 ## Sample app
 
 ![Sample portfolio site](docs/portfolio-site.png)
 
 ## Status
 
-The AWS environment is turned off, so nothing is live and the deploy pipelines are skipped. The cluster itself is built with Terraform in [Infra-Platform-Business-Tools](https://github.com/moathsalman96/Infra-Platform-Business-Tools). AWS account numbers here are placeholders (`123456789012`).
+The AWS environment is turned off, so the deploy pipelines are skipped. The sample site is hosted on [GitHub Pages](https://moathsalman96.github.io/platform-tools/). The cluster itself is built with Terraform in [Infra-Platform-Business-Tools](https://github.com/moathsalman96/Infra-Platform-Business-Tools). AWS account numbers here are placeholders (`123456789012`).

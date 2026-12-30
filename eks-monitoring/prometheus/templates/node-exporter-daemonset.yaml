@@ -13,9 +13,6 @@ spec:
     metadata:
       labels:
         app: "{{ .Release.Name }}-node-exporter"                     # Pod label used by selector + services
-      annotations:
-        prometheus.io/scrape: "true"                               # Prometheus should scrape this pod
-        prometheus.io/port: "9100"                                 # Metrics port exposed by node-exporter
 
     spec:
       hostNetwork: true                                            # Pod uses the node’s network namespace (sees node networking)

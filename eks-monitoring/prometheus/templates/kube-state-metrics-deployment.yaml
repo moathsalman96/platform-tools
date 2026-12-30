@@ -13,9 +13,6 @@ spec:
     metadata:
       labels:
         app: "{{ .Release.Name }}-kube-state-metrics"      # Pod label (must match selector)
-      annotations:
-        prometheus.io/scrape: "true"                     # Prometheus will scrape pods that opt-in
-        prometheus.io/port: "8080"                       # Scrape port on the pod
 
     spec:
       serviceAccountName: "{{ .Release.Name }}-kube-state-metrics"  # Identity used to read Kubernetes API (RBAC)
@@ -57,5 +54,5 @@ spec:
 
 # SUMMARY:
 # This Deployment runs kube-state-metrics, which reads Kubernetes object state (pods, deployments, nodes, PVCs, etc.)
-# and exposes it as Prometheus metrics on port 8080. Prometheus discovers/scrapes it via the prometheus.io annotations.
+# and exposes it as Prometheus metrics on port 8080. Prometheus scrapes it through its own kube-state-metrics job.
 # RBAC is required (ServiceAccount + ClusterRole/Binding) so it can list/watch resources cluster-wide.

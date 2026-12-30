@@ -3,9 +3,6 @@ kind: Service                                            # Stable DNS/IP that ro
 metadata:
   name: "{{ .Release.Name }}-kube-state-metrics"            # Service name (Helm release scoped)
   namespace: {{ .Values.namespace }}                      # Namespace (ex: monitoring)
-  annotations:
-    prometheus.io/scrape: "true"                          # Lets Prometheus auto-discover this target (service/endpoints job)
-    prometheus.io/port: "8080"                            # Tells Prometheus which port to scrape
 
 spec:
   type: ClusterIP                                         # Internal-only service (not exposed to the internet)

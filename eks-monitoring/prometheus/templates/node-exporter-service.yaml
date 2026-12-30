@@ -3,9 +3,6 @@ kind: Service                                    # Stable network endpoint for a
 metadata:
   name: "{{ .Release.Name }}-node-exporter"        # Service name (Helm release prefix)
   namespace: {{ .Values.namespace }}             # Namespace (ex: monitoring)
-  annotations:
-    prometheus.io/scrape: "true"                 # Hint for Prometheus: this service has metrics
-    prometheus.io/port: "9100"                   # Hint: scrape this port
 
 spec:
   type: ClusterIP                                # Internal-only service (inside cluster)

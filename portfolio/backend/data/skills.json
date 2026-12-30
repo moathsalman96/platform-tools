@@ -64,7 +64,8 @@
         "Elasticsearch",
         "Fluentd",
         "Kibana",
-        "ClickHouse"
+        "ClickHouse",
+        "Azure Monitor"
       ]
     },
     {

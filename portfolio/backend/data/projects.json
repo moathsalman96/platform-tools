@@ -2,7 +2,7 @@
   {
     "id": 1,
     "title": "DevOps Portfolio Platform",
-    "description": "Two-tier portfolio website deployed via GitOps to showcase skills, projects, and experience. Built end-to-end from application code to production deployment on EKS using a full platform engineering stack.",
+    "description": "Two-tier portfolio website deployed via GitOps to showcase skills, projects, and experience. Built end to end, from application code to deployment on a personal EKS cluster.",
     "techStack": [
       "React",
       "Node.js",
@@ -28,7 +28,7 @@
   {
     "id": 2,
     "title": "Platform Tools — Kubernetes Infrastructure Toolkit",
-    "description": "Collection of production-ready Kubernetes platform tools deployed via FluxCD and Kustomize, providing observability, autoscaling, secrets management, and centralized logging for EKS clusters.",
+    "description": "Collection of Kubernetes platform tools deployed via FluxCD and Kustomize, providing observability, autoscaling, secrets management, and centralized logging for EKS clusters.",
     "techStack": [
       "Kubernetes",
       "FluxCD",
@@ -37,16 +37,16 @@
       "Grafana",
       "Thanos",
       "Elasticsearch",
-      "Fluentd",
+      "Fluent Bit",
       "Kibana",
       "Karpenter",
       "Sealed Secrets",
       "GitHub Actions"
     ],
     "highlights": [
-      "Thanos integration for long-term Prometheus metrics storage and multi-cluster querying",
+      "Thanos integration for long-term Prometheus metrics storage",
       "Sealed Secrets for GitOps-safe encrypted secret management in Kubernetes",
-      "EFK stack (Elasticsearch, Fluentd, Kibana) for centralized log aggregation",
+      "EFK stack (Elasticsearch, Fluent Bit, Kibana) for centralized log aggregation",
       "Karpenter configuration for intelligent node autoscaling on EKS",
       "Full FluxCD GitOps setup with Kustomize overlays for environment management"
     ],
@@ -55,7 +55,7 @@
   {
     "id": 3,
     "title": "ProjectX — Modular AWS Infrastructure with Terraform",
-    "description": "Production-grade modular Terraform project that provisions a complete AWS environment from VPC networking to EKS clusters, DocumentDB databases, and application deployments with IRSA-based secrets management.",
+    "description": "Modular Terraform project that provisions a complete AWS environment from VPC networking to EKS clusters, DocumentDB databases, and application deployments with IRSA-based secrets management.",
     "techStack": [
       "Terraform",
       "AWS EKS",
@@ -80,7 +80,7 @@
   {
     "id": 4,
     "title": "EKS Monitoring Stack with Thanos",
-    "description": "Deployed and configured a Prometheus and Grafana monitoring stack on EKS with Thanos for long-term metrics retention and high-availability querying across clusters.",
+    "description": "Deployed and configured a Prometheus and Grafana monitoring stack on EKS with Thanos for long-term metrics retention and a single query layer.",
     "techStack": [
       "Prometheus",
       "Grafana",
@@ -116,18 +116,18 @@
   {
     "id": 6,
     "title": "EFK Centralized Logging Stack",
-    "description": "Deployed a centralized logging pipeline using Elasticsearch, Fluentd, and Kibana across Kubernetes clusters for structured log aggregation, search, and visualization.",
+    "description": "Deployed a centralized logging pipeline using Elasticsearch, Fluent Bit, and Kibana on Kubernetes for structured log aggregation, search, and visualization.",
     "techStack": [
       "Elasticsearch",
-      "Fluentd",
+      "Fluent Bit",
       "Kibana",
       "Kubernetes",
       "FluxCD",
       "Kustomize"
     ],
     "highlights": [
-      "Centralized log collection across staging and production namespaces",
-      "Fluentd daemonsets for node-level log forwarding to Elasticsearch",
+      "Centralized log collection from all namespaces in the dev cluster",
+      "Fluent Bit DaemonSet for node-level log forwarding to Elasticsearch",
       "Kibana dashboards for real-time log search and troubleshooting"
     ],
     "github": "https://github.com/moathsalman96/platform-tools"

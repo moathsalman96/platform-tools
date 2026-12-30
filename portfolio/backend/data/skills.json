@@ -1,103 +1,106 @@
 {
   "categories": [
     {
-      "name": "Cloud Platforms & Infra",
+      "name": "Cloud & Networking",
       "skills": [
         "AWS",
         "EKS",
+        "VPC",
         "IAM",
+        "IRSA",
         "ALB/NLB",
+        "ECR",
+        "S3",
+        "CloudWatch",
         "Azure",
         "AKS",
-        "Azure AD",
-        "ACR"
+        "ACR",
+        "Key Vault"
       ]
     },
     {
-      "name": "Containers & Orchestration",
+      "name": "Programming & Systems",
+      "skills": [
+        "Python",
+        "Bash",
+        "Go",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Kubernetes & Containers",
       "skills": [
         "Kubernetes",
-        "Helm",
         "Docker",
+        "Helm",
+        "Kustomize",
         "Karpenter",
-        "NGINX Ingress",
         "HPA",
-        "Rancher",
-        "Istio"
+        "KEDA",
+        "Istio",
+        "Gateway API",
+        "NetworkPolicy",
+        "NGINX Ingress"
       ]
     },
     {
-      "name": "Infrastructure as Code",
+      "name": "Infrastructure as Code, CI/CD & GitOps",
       "skills": [
-        "Terraform"
-      ]
-    },
-    {
-      "name": "CI/CD & GitOps",
-      "skills": [
+        "Terraform",
         "GitHub Actions",
         "GitLab CI",
-        "FluxCD"
+        "Flux CD"
       ]
     },
     {
-      "name": "Monitoring & Observability",
+      "name": "Observability",
       "skills": [
+        "OpenTelemetry",
         "Prometheus",
         "Grafana",
         "Thanos",
+        "Loki",
+        "Sentry",
         "Elasticsearch",
         "Fluentd",
         "Kibana",
-        "CloudWatch"
+        "ClickHouse"
       ]
     },
     {
-      "name": "Security & Secrets Management",
+      "name": "Reliability & Operations",
       "skills": [
+        "Incident response",
+        "On-call",
+        "SLA/SLO",
+        "PagerDuty"
+      ]
+    },
+    {
+      "name": "AI Tooling",
+      "skills": [
+        "Claude Code",
+        "MCP",
+        "GitHub Copilot"
+      ]
+    },
+    {
+      "name": "Data & Messaging",
+      "skills": [
+        "PostgreSQL",
+        "MongoDB",
+        "Kafka"
+      ]
+    },
+    {
+      "name": "Security & Secrets",
+      "skills": [
+        "cert-manager",
+        "External Secrets",
         "Sealed Secrets",
         "AWS Secrets Manager",
-        "IRSA",
-        "cert-manager"
-      ]
-    },
-    {
-      "name": "Databases",
-      "skills": [
-        "MongoDB",
-        "DynamoDB",
-        "MySQL"
-      ]
-    },
-    {
-      "name": "Scripting & Automation",
-      "skills": [
-        "Linux",
-        "Bash",
-        "Python"
-      ]
-    },
-    {
-      "name": "Platform & Operations",
-      "skills": [
-        "SLA/SLO",
-        "Incident Response",
-        "API Systems",
-        "Jira",
-        "Confluence"
-      ]
-    },
-    {
-      "name": "AI & Developer Acceleration",
-      "skills": [
-        "GitHub Copilot",
-        "Claude",
-        "Claude Code",
-        "ChatGPT",
-        "Cursor",
-        "LLMs",
-        "Prompt Engineering",
-        "AI-Assisted Development"
+        "Trivy",
+        "FIPS 140-3"
       ]
     }
   ],

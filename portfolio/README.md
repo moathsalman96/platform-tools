@@ -1,8 +1,8 @@
 # Portfolio Application
 
-A production-grade personal portfolio deployed on Kubernetes (EKS) using GitOps principles with FluxCD, Istio service mesh, and automated CI/CD via GitHub Actions.
+A personal portfolio project deployed on Kubernetes (EKS) using GitOps principles with FluxCD, Istio service mesh, and automated CI/CD via GitHub Actions. Built with production practices: image scanning, automatic TLS, health checks and two copies of each service.
 
-**Live at:** `https://portfolio.grafanamoath.click`
+**Site:** `moathsalman.com` (not live right now). The code and setup steps are below.
 
 ---
 

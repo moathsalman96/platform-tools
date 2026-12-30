@@ -64,8 +64,7 @@ efk-logging/
 │   └── basic-auth-sealed.yaml          # SealedSecret for ES credentials
 └── overlays/
     └── dev/
-        ├── kustomization.yaml          # Imports base + dev patch
-        └── patch.yaml                  # Dev overrides
+        └── kustomization.yaml          # Imports base
 ```
 
 ### What Each File Does
